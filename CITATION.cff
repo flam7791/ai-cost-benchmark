@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this software, please cite it as below."
+type: software
+title: ai-cost-benchmark
+abstract: "Comparable AI unit costs across a peer group of organisations without exposing any one of them: a seven-tower cost taxonomy, validation, currency normalisation, eight unit-cost KPIs, peer quartiles with a minimum-contributor rule, and an agent that drafts each participant's brief from its own file only."
+authors:
+  - given-names: Flavio
+    family-names: Mericio
+version: 0.1.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/flam7791/ai-cost-benchmark"
+url: "https://github.com/flam7791/ai-cost-benchmark"
+keywords:
+  - ai-cost
+  - finops
+  - benchmarking
+  - unit-economics
+  - ai-governance

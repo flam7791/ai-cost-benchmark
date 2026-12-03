@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "note": "Seven AI cost towers. Every cost line in a submission maps to exactly one tower and one nature (run or change).",
+  "towers": {
+    "people": {"label": "AI people", "definition": "Staff and contractor time spent delivering, operating and supporting AI use cases, as full-time equivalents at loaded cost (salary, social charges, overhead)."},
+    "licences": {"label": "AI assistant licences", "definition": "Per-seat subscriptions for AI assistants and AI features in productivity and business software."},
+    "consumption": {"label": "Model consumption", "definition": "Pay-per-use model and API charges: tokens, credits and requests, whether billed by a provider or recharged by an internal gateway."},
+    "platform": {"label": "Platform and infrastructure", "definition": "Compute (including GPUs), hosting, vector and search services, AI platform software and their support contracts."},
+    "data": {"label": "Data and knowledge preparation", "definition": "Preparing, labelling and curating data and knowledge bases for AI use cases."},
+    "assurance": {"label": "Governance and assurance", "definition": "AI risk and compliance reviews, evaluations, red-teaming, audits and AI policy work."},
+    "enablement": {"label": "Training and change", "definition": "AI literacy programmes, training and change management for AI adoption."}
+  },
+  "natures": {
+    "run": "Operating what is already in production.",
+    "change": "Building or piloting something new."
+  }
+}

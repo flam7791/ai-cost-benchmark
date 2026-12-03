@@ -1,0 +1,64 @@
+{
+  "participant": "PT-04",
+  "fiscal_year": 2025,
+  "currency": "GBP",
+  "profile": {
+    "employees": 3100,
+    "it_spend": 29585779.0
+  },
+  "volumes": {
+    "paid_seats": 1085,
+    "monthly_active_users": 873,
+    "requests": 1777016,
+    "use_cases_production": 6,
+    "use_cases_pilot": 7
+  },
+  "cost_lines": [
+    {
+      "tower": "people",
+      "nature": "run",
+      "amount": 339445.0
+    },
+    {
+      "tower": "people",
+      "nature": "change",
+      "amount": 283845.0
+    },
+    {
+      "tower": "licences",
+      "nature": "run",
+      "amount": 340510.0
+    },
+    {
+      "tower": "consumption",
+      "nature": "run",
+      "amount": 8690.0
+    },
+    {
+      "tower": "platform",
+      "nature": "run",
+      "amount": 85908.0
+    },
+    {
+      "tower": "platform",
+      "nature": "change",
+      "amount": 47679.0
+    },
+    {
+      "tower": "data",
+      "nature": "change",
+      "amount": 21014.0
+    },
+    {
+      "tower": "assurance",
+      "nature": "run",
+      "amount": 14879.0
+    },
+    {
+      "tower": "enablement",
+      "nature": "change",
+      "amount": 33481.0
+    }
+  ],
+  "notes": ""
+}

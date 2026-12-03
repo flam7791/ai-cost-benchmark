@@ -1,0 +1,64 @@
+{
+  "participant": "PT-06",
+  "fiscal_year": 2025,
+  "currency": "EUR",
+  "profile": {
+    "employees": 5400,
+    "it_spend": 67463732.0
+  },
+  "volumes": {
+    "paid_seats": 1350,
+    "monthly_active_users": 914,
+    "requests": 1160345,
+    "use_cases_production": 8,
+    "use_cases_pilot": 8
+  },
+  "cost_lines": [
+    {
+      "tower": "people",
+      "nature": "run",
+      "amount": 1017279.0
+    },
+    {
+      "tower": "people",
+      "nature": "change",
+      "amount": 740240.0
+    },
+    {
+      "tower": "licences",
+      "nature": "run",
+      "amount": 427115.0
+    },
+    {
+      "tower": "consumption",
+      "nature": "run",
+      "amount": 32841.0
+    },
+    {
+      "tower": "platform",
+      "nature": "run",
+      "amount": 245533.0
+    },
+    {
+      "tower": "platform",
+      "nature": "change",
+      "amount": 142496.0
+    },
+    {
+      "tower": "data",
+      "nature": "change",
+      "amount": 122924.0
+    },
+    {
+      "tower": "assurance",
+      "nature": "run",
+      "amount": 44233.0
+    },
+    {
+      "tower": "enablement",
+      "nature": "change",
+      "amount": 44060.0
+    }
+  ],
+  "notes": "Large document-processing batch in Q3 billed per token."
+}

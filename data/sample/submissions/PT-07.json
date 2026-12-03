@@ -1,0 +1,64 @@
+{
+  "participant": "PT-07",
+  "fiscal_year": 2025,
+  "currency": "USD",
+  "profile": {
+    "employees": 2200,
+    "it_spend": 32886957.0
+  },
+  "volumes": {
+    "paid_seats": 880,
+    "monthly_active_users": 2540,
+    "requests": 609051,
+    "use_cases_production": 4,
+    "use_cases_pilot": 6
+  },
+  "cost_lines": [
+    {
+      "tower": "people",
+      "nature": "run",
+      "amount": 247852.0
+    },
+    {
+      "tower": "people",
+      "nature": "change",
+      "amount": 236276.0
+    },
+    {
+      "tower": "licences",
+      "nature": "run",
+      "amount": 297401.0
+    },
+    {
+      "tower": "consumption",
+      "nature": "run",
+      "amount": 4728.0
+    },
+    {
+      "tower": "platform",
+      "nature": "run",
+      "amount": 72873.0
+    },
+    {
+      "tower": "platform",
+      "nature": "change",
+      "amount": 22436.0
+    },
+    {
+      "tower": "data",
+      "nature": "change",
+      "amount": 34596.0
+    },
+    {
+      "tower": "assurance",
+      "nature": "run",
+      "amount": 10463.0
+    },
+    {
+      "tower": "enablement",
+      "nature": "change",
+      "amount": 44288.0
+    }
+  ],
+  "notes": "Active users counted from sign-in logs, including external partners."
+}

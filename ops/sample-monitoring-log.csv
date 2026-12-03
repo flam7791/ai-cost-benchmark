@@ -1,0 +1,4 @@
+# SAMPLE DATA - invented to show the log format. Not from any real deployment.
+cycle,invited,submitted,excluded_after_clinic,kpis_published,briefs_drafted,check_brief_failures,coordinator_edits_per_brief,confidentiality_incidents,notes
+FY2024-pilot,6,5,1,5,5,1,2.0,0,a brief rounded a median to a figure not in the file; added as eval case
+FY2025,10,8,1,7,8,0,1.0,0,K6 suppressed: only four participants have use cases in production

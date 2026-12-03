@@ -1,0 +1,6 @@
+{
+  "base": "EUR",
+  "year": 2025,
+  "source": "SAMPLE rates for the synthetic example only. Replace with the source the peer group agrees for the cycle, for example central-bank annual averages.",
+  "eur_per_unit": {"EUR": 1.0, "USD": 0.92, "GBP": 1.17, "CHF": 1.06}
+}

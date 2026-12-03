@@ -1,0 +1,64 @@
+{
+  "participant": "PT-01",
+  "fiscal_year": 2025,
+  "currency": "EUR",
+  "profile": {
+    "employees": 4200,
+    "it_spend": 38502313.0
+  },
+  "volumes": {
+    "paid_seats": 1260,
+    "monthly_active_users": 953,
+    "requests": 1780935,
+    "use_cases_production": 5,
+    "use_cases_pilot": 5
+  },
+  "cost_lines": [
+    {
+      "tower": "people",
+      "nature": "run",
+      "amount": 355235.0
+    },
+    {
+      "tower": "people",
+      "nature": "change",
+      "amount": 265367.0
+    },
+    {
+      "tower": "licences",
+      "nature": "run",
+      "amount": 384631.0
+    },
+    {
+      "tower": "consumption",
+      "nature": "run",
+      "amount": 10693.0
+    },
+    {
+      "tower": "platform",
+      "nature": "run",
+      "amount": 84355.0
+    },
+    {
+      "tower": "platform",
+      "nature": "change",
+      "amount": 78960.0
+    },
+    {
+      "tower": "data",
+      "nature": "change",
+      "amount": 68469.0
+    },
+    {
+      "tower": "assurance",
+      "nature": "run",
+      "amount": 16614.0
+    },
+    {
+      "tower": "enablement",
+      "nature": "change",
+      "amount": 36495.0
+    }
+  ],
+  "notes": ""
+}

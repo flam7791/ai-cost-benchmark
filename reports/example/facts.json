@@ -1,0 +1,661 @@
+{
+  "meta": {
+    "tool": "aibench",
+    "version": "0.1.0",
+    "scope": "coordinator",
+    "taxonomy_version": "0.1.0",
+    "sample_data": true
+  },
+  "cycle": "FY2025",
+  "base_currency": "EUR",
+  "fx_source": "SAMPLE rates for the synthetic example only. Replace with the source the peer group agrees for the cycle, for example central-bank annual averages.",
+  "min_contributors": 5,
+  "group": {
+    "submitted": 8,
+    "included": 7,
+    "excluded": 1
+  },
+  "kpi_stats": {
+    "K1": {
+      "status": "published",
+      "n": 7,
+      "p25": 3.4,
+      "median": 3.62,
+      "p75": 4.08
+    },
+    "K2": {
+      "status": "published",
+      "n": 7,
+      "p25": 346.48,
+      "median": 409.22,
+      "p75": 482.63
+    },
+    "K3": {
+      "status": "published",
+      "n": 7,
+      "p25": 38.19,
+      "median": 41.1,
+      "p75": 45.59
+    },
+    "K4": {
+      "status": "published",
+      "n": 7,
+      "p25": 62.78,
+      "median": 73.85,
+      "p75": 75.62
+    },
+    "K5": {
+      "status": "published",
+      "n": 7,
+      "p25": 6.47,
+      "median": 7.65,
+      "p75": 8.34
+    },
+    "K6": {
+      "status": "suppressed",
+      "n": 4,
+      "reason": "fewer than 5 contributors"
+    },
+    "K7": {
+      "status": "published",
+      "n": 7,
+      "p25": 1.34,
+      "median": 1.52,
+      "p75": 1.6
+    },
+    "K8": {
+      "status": "published",
+      "n": 7,
+      "p25": 64.92,
+      "median": 65.46,
+      "p75": 70.37
+    }
+  },
+  "mix_stats": {
+    "people": {
+      "status": "published",
+      "n": 7,
+      "p25": 42.5,
+      "median": 48.12,
+      "p75": 54.58
+    },
+    "licences": {
+      "status": "published",
+      "n": 7,
+      "p25": 25.97,
+      "median": 28.97,
+      "p75": 37.88
+    },
+    "consumption": {
+      "status": "published",
+      "n": 7,
+      "p25": 0.79,
+      "median": 0.87,
+      "p75": 1.06
+    },
+    "platform": {
+      "status": "published",
+      "n": 7,
+      "p25": 10.59,
+      "median": 11.36,
+      "p75": 12.77
+    },
+    "data": {
+      "status": "published",
+      "n": 7,
+      "p25": 2.04,
+      "median": 2.36,
+      "p75": 3.6
+    },
+    "assurance": {
+      "status": "published",
+      "n": 7,
+      "p25": 1.34,
+      "median": 1.52,
+      "p75": 1.6
+    },
+    "enablement": {
+      "status": "published",
+      "n": 7,
+      "p25": 2.29,
+      "median": 2.85,
+      "p75": 3.82
+    }
+  },
+  "participants": {
+    "PT-01": {
+      "status": "included",
+      "findings": [],
+      "file": "PT-01.json",
+      "notes": "",
+      "totals_eur": {
+        "total": 1300819.0,
+        "by_tower": {
+          "people": 620602.0,
+          "licences": 384631.0,
+          "consumption": 10693.0,
+          "platform": 163315.0,
+          "data": 68469.0,
+          "assurance": 16614.0,
+          "enablement": 36495.0
+        },
+        "run": 851528.0,
+        "change": 449291.0
+      },
+      "kpis": {
+        "K1": 3.38,
+        "K2": 309.72,
+        "K3": 34.57,
+        "K4": 75.63,
+        "K5": 6.0,
+        "K6": 175938.6,
+        "K7": 1.28,
+        "K8": 65.46
+      },
+      "mix_pct": {
+        "people": 47.71,
+        "licences": 29.57,
+        "consumption": 0.82,
+        "platform": 12.55,
+        "data": 5.26,
+        "assurance": 1.28,
+        "enablement": 2.81
+      },
+      "positions": {
+        "K1": {
+          "band": "below P25",
+          "diff_vs_median_pct": -6.6
+        },
+        "K2": {
+          "band": "below P25",
+          "diff_vs_median_pct": -24.3
+        },
+        "K3": {
+          "band": "below P25",
+          "diff_vs_median_pct": -15.9
+        },
+        "K4": {
+          "band": "above P75",
+          "diff_vs_median_pct": 2.4
+        },
+        "K5": {
+          "band": "below P25",
+          "diff_vs_median_pct": -21.6
+        },
+        "K6": {
+          "band": null,
+          "diff_vs_median_pct": null
+        },
+        "K7": {
+          "band": "below P25",
+          "diff_vs_median_pct": -15.8
+        },
+        "K8": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": 0.0
+        }
+      }
+    },
+    "PT-02": {
+      "status": "included",
+      "findings": [],
+      "file": "PT-02.json",
+      "notes": "",
+      "totals_eur": {
+        "total": 1603440.0,
+        "by_tower": {
+          "people": 899971.0,
+          "licences": 410783.0,
+          "consumption": 15380.0,
+          "platform": 177239.0,
+          "data": 45580.0,
+          "assurance": 26111.0,
+          "enablement": 28377.0
+        },
+        "run": 1047832.0,
+        "change": 555608.0
+      },
+      "kpis": {
+        "K1": 5.9,
+        "K2": 616.71,
+        "K3": 41.1,
+        "K4": 73.85,
+        "K5": 8.61,
+        "K6": 232856.05,
+        "K7": 1.63,
+        "K8": 65.35
+      },
+      "mix_pct": {
+        "people": 56.13,
+        "licences": 25.62,
+        "consumption": 0.96,
+        "platform": 11.05,
+        "data": 2.84,
+        "assurance": 1.63,
+        "enablement": 1.77
+      },
+      "positions": {
+        "K1": {
+          "band": "above P75",
+          "diff_vs_median_pct": 63.0
+        },
+        "K2": {
+          "band": "above P75",
+          "diff_vs_median_pct": 50.7
+        },
+        "K3": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": 0.0
+        },
+        "K4": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": 0.0
+        },
+        "K5": {
+          "band": "above P75",
+          "diff_vs_median_pct": 12.5
+        },
+        "K6": {
+          "band": null,
+          "diff_vs_median_pct": null
+        },
+        "K7": {
+          "band": "above P75",
+          "diff_vs_median_pct": 7.2
+        },
+        "K8": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": -0.2
+        }
+      }
+    },
+    "PT-03": {
+      "status": "included",
+      "findings": [],
+      "file": "PT-03.json",
+      "notes": "All AI use cases are still pilots this year.",
+      "totals_eur": {
+        "total": 440678.0,
+        "by_tower": {
+          "people": 212034.0,
+          "licences": 116000.0,
+          "consumption": 3382.0,
+          "platform": 57184.0,
+          "data": 10384.0,
+          "assurance": 7157.0,
+          "enablement": 34537.0
+        },
+        "run": 284205.0,
+        "change": 156473.0
+      },
+      "kpis": {
+        "K1": 2.09,
+        "K2": 244.82,
+        "K3": 49.25,
+        "K4": 56.11,
+        "K5": 8.06,
+        "K6": null,
+        "K7": 1.62,
+        "K8": 64.49
+      },
+      "mix_pct": {
+        "people": 48.12,
+        "licences": 26.32,
+        "consumption": 0.77,
+        "platform": 12.98,
+        "data": 2.36,
+        "assurance": 1.62,
+        "enablement": 7.84
+      },
+      "positions": {
+        "K1": {
+          "band": "below P25",
+          "diff_vs_median_pct": -42.3
+        },
+        "K2": {
+          "band": "below P25",
+          "diff_vs_median_pct": -40.2
+        },
+        "K3": {
+          "band": "above P75",
+          "diff_vs_median_pct": 19.8
+        },
+        "K4": {
+          "band": "below P25",
+          "diff_vs_median_pct": -24.0
+        },
+        "K5": {
+          "band": "median to P75",
+          "diff_vs_median_pct": 5.4
+        },
+        "K6": {
+          "band": null,
+          "diff_vs_median_pct": null
+        },
+        "K7": {
+          "band": "above P75",
+          "diff_vs_median_pct": 6.6
+        },
+        "K8": {
+          "band": "below P25",
+          "diff_vs_median_pct": -1.5
+        }
+      }
+    },
+    "PT-04": {
+      "status": "included",
+      "findings": [],
+      "file": "PT-04.json",
+      "notes": "",
+      "totals_eur": {
+        "total": 1375278.0,
+        "by_tower": {
+          "people": 729249.0,
+          "licences": 398397.0,
+          "consumption": 10167.0,
+          "platform": 156297.0,
+          "data": 24586.0,
+          "assurance": 17408.0,
+          "enablement": 39173.0
+        },
+        "run": 923635.0,
+        "change": 451642.0
+      },
+      "kpis": {
+        "K1": 3.97,
+        "K2": 443.64,
+        "K3": 39.0,
+        "K4": 80.46,
+        "K5": 5.72,
+        "K6": 156284.7,
+        "K7": 1.27,
+        "K8": 67.16
+      },
+      "mix_pct": {
+        "people": 53.03,
+        "licences": 28.97,
+        "consumption": 0.74,
+        "platform": 11.36,
+        "data": 1.79,
+        "assurance": 1.27,
+        "enablement": 2.85
+      },
+      "positions": {
+        "K1": {
+          "band": "median to P75",
+          "diff_vs_median_pct": 9.7
+        },
+        "K2": {
+          "band": "median to P75",
+          "diff_vs_median_pct": 8.4
+        },
+        "K3": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": -5.1
+        },
+        "K4": {
+          "band": "above P75",
+          "diff_vs_median_pct": 9.0
+        },
+        "K5": {
+          "band": "below P25",
+          "diff_vs_median_pct": -25.2
+        },
+        "K6": {
+          "band": null,
+          "diff_vs_median_pct": null
+        },
+        "K7": {
+          "band": "below P25",
+          "diff_vs_median_pct": -16.4
+        },
+        "K8": {
+          "band": "median to P75",
+          "diff_vs_median_pct": 2.6
+        }
+      }
+    },
+    "PT-05": {
+      "status": "included",
+      "findings": [],
+      "file": "PT-05.json",
+      "notes": "All AI use cases are still pilots this year.",
+      "totals_eur": {
+        "total": 388755.0,
+        "by_tower": {
+          "people": 127442.0,
+          "licences": 187007.0,
+          "consumption": 6265.0,
+          "platform": 39382.0,
+          "data": 8884.0,
+          "assurance": 5495.0,
+          "enablement": 14280.0
+        },
+        "run": 296942.0,
+        "change": 91813.0
+      },
+      "kpis": {
+        "K1": 3.62,
+        "K2": 409.22,
+        "K3": 37.37,
+        "K4": 75.61,
+        "K5": 7.65,
+        "K6": null,
+        "K7": 1.41,
+        "K8": 76.38
+      },
+      "mix_pct": {
+        "people": 32.78,
+        "licences": 48.1,
+        "consumption": 1.61,
+        "platform": 10.13,
+        "data": 2.29,
+        "assurance": 1.41,
+        "enablement": 3.67
+      },
+      "positions": {
+        "K1": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": 0.0
+        },
+        "K2": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": 0.0
+        },
+        "K3": {
+          "band": "below P25",
+          "diff_vs_median_pct": -9.1
+        },
+        "K4": {
+          "band": "median to P75",
+          "diff_vs_median_pct": 2.4
+        },
+        "K5": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": 0.0
+        },
+        "K6": {
+          "band": null,
+          "diff_vs_median_pct": null
+        },
+        "K7": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": -7.2
+        },
+        "K8": {
+          "band": "above P75",
+          "diff_vs_median_pct": 16.7
+        }
+      }
+    },
+    "PT-06": {
+      "status": "included",
+      "findings": [
+        {
+          "level": "warning",
+          "code": "outlier-K5",
+          "message": "Consumption cost per 1,000 requests is far outside the peer range: please confirm the figures behind it."
+        }
+      ],
+      "file": "PT-06.json",
+      "notes": "Large document-processing batch in Q3 billed per token.",
+      "totals_eur": {
+        "total": 2816721.0,
+        "by_tower": {
+          "people": 1757519.0,
+          "licences": 427115.0,
+          "consumption": 32841.0,
+          "platform": 388029.0,
+          "data": 122924.0,
+          "assurance": 44233.0,
+          "enablement": 44060.0
+        },
+        "run": 1767001.0,
+        "change": 1049720.0
+      },
+      "kpis": {
+        "K1": 4.18,
+        "K2": 521.62,
+        "K3": 41.94,
+        "K4": 67.7,
+        "K5": 28.3,
+        "K6": 293193.25,
+        "K7": 1.57,
+        "K8": 62.73
+      },
+      "mix_pct": {
+        "people": 62.4,
+        "licences": 15.16,
+        "consumption": 1.17,
+        "platform": 13.78,
+        "data": 4.36,
+        "assurance": 1.57,
+        "enablement": 1.56
+      },
+      "positions": {
+        "K1": {
+          "band": "above P75",
+          "diff_vs_median_pct": 15.5
+        },
+        "K2": {
+          "band": "above P75",
+          "diff_vs_median_pct": 27.5
+        },
+        "K3": {
+          "band": "median to P75",
+          "diff_vs_median_pct": 2.0
+        },
+        "K4": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": -8.3
+        },
+        "K5": {
+          "band": "above P75",
+          "diff_vs_median_pct": 269.9
+        },
+        "K6": {
+          "band": null,
+          "diff_vs_median_pct": null
+        },
+        "K7": {
+          "band": "median to P75",
+          "diff_vs_median_pct": 3.3
+        },
+        "K8": {
+          "band": "below P25",
+          "diff_vs_median_pct": -4.2
+        }
+      }
+    },
+    "PT-07": {
+      "status": "excluded",
+      "findings": [
+        {
+          "level": "error",
+          "code": "active-users",
+          "message": "Monthly active users exceed employees: the counting basis differs from the definition."
+        },
+        {
+          "level": "warning",
+          "code": "utilisation",
+          "message": "Active users are well above paid seats: please confirm how users are counted."
+        }
+      ],
+      "file": "PT-07.json",
+      "notes": "Active users counted from sign-in logs, including external partners."
+    },
+    "PT-08": {
+      "status": "included",
+      "findings": [],
+      "file": "PT-08.json",
+      "notes": "All AI use cases are still pilots this year.",
+      "totals_eur": {
+        "total": 574857.0,
+        "by_tower": {
+          "people": 214410.0,
+          "licences": 265522.0,
+          "consumption": 5016.0,
+          "platform": 48085.0,
+          "data": 10236.0,
+          "assurance": 8742.0,
+          "enablement": 22846.0
+        },
+        "run": 422980.0,
+        "change": 151877.0
+      },
+      "kpis": {
+        "K1": 3.42,
+        "K2": 383.24,
+        "K3": 51.95,
+        "K4": 57.87,
+        "K5": 6.94,
+        "K6": null,
+        "K7": 1.52,
+        "K8": 73.58
+      },
+      "mix_pct": {
+        "people": 37.3,
+        "licences": 46.19,
+        "consumption": 0.87,
+        "platform": 8.36,
+        "data": 1.78,
+        "assurance": 1.52,
+        "enablement": 3.97
+      },
+      "positions": {
+        "K1": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": -5.5
+        },
+        "K2": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": -6.3
+        },
+        "K3": {
+          "band": "above P75",
+          "diff_vs_median_pct": 26.4
+        },
+        "K4": {
+          "band": "below P25",
+          "diff_vs_median_pct": -21.6
+        },
+        "K5": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": -9.3
+        },
+        "K6": {
+          "band": null,
+          "diff_vs_median_pct": null
+        },
+        "K7": {
+          "band": "P25 to median",
+          "diff_vs_median_pct": 0.0
+        },
+        "K8": {
+          "band": "above P75",
+          "diff_vs_median_pct": 12.4
+        }
+      }
+    }
+  }
+}

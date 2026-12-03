@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "cycle": "FY2025",
+  "fiscal_year": 2025,
+  "base_currency": "EUR",
+  "min_contributors": 5,
+  "statistics": ["p25", "median", "p75"],
+  "quantile_method": "inclusive linear interpolation (Python statistics.quantiles, method='inclusive')",
+  "outlier_factor": 3.0,
+  "warn_if_ai_share_of_it_above": 0.5,
+  "warn_if_utilisation_above": 1.2
+}

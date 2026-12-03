@@ -1,0 +1,64 @@
+{
+  "participant": "PT-08",
+  "fiscal_year": 2025,
+  "currency": "EUR",
+  "profile": {
+    "employees": 1500,
+    "it_spend": 16824384.0
+  },
+  "volumes": {
+    "paid_seats": 750,
+    "monthly_active_users": 434,
+    "requests": 722590,
+    "use_cases_production": 0,
+    "use_cases_pilot": 4
+  },
+  "cost_lines": [
+    {
+      "tower": "people",
+      "nature": "run",
+      "amount": 117908.0
+    },
+    {
+      "tower": "people",
+      "nature": "change",
+      "amount": 96502.0
+    },
+    {
+      "tower": "licences",
+      "nature": "run",
+      "amount": 265522.0
+    },
+    {
+      "tower": "consumption",
+      "nature": "run",
+      "amount": 5016.0
+    },
+    {
+      "tower": "platform",
+      "nature": "run",
+      "amount": 25792.0
+    },
+    {
+      "tower": "platform",
+      "nature": "change",
+      "amount": 22293.0
+    },
+    {
+      "tower": "data",
+      "nature": "change",
+      "amount": 10236.0
+    },
+    {
+      "tower": "assurance",
+      "nature": "run",
+      "amount": 8742.0
+    },
+    {
+      "tower": "enablement",
+      "nature": "change",
+      "amount": 22846.0
+    }
+  ],
+  "notes": "All AI use cases are still pilots this year."
+}

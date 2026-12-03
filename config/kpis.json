@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0",
+  "kpis": [
+    {"id": "K1", "name": "AI spend as a share of IT spend", "unit": "percent", "formula": "total AI cost / IT spend x 100", "needs": ["it_spend"], "direction": "context"},
+    {"id": "K2", "name": "AI spend per employee", "unit": "EUR", "formula": "total AI cost / employees", "needs": ["employees"], "direction": "context"},
+    {"id": "K3", "name": "Assistant cost per active user per month", "unit": "EUR", "formula": "(licences + consumption) / monthly active users / 12", "needs": ["monthly_active_users"], "direction": "context"},
+    {"id": "K4", "name": "Licence utilisation", "unit": "percent", "formula": "monthly active users / paid seats x 100", "needs": ["paid_seats"], "direction": "higher-is-better"},
+    {"id": "K5", "name": "Consumption cost per 1,000 requests", "unit": "EUR", "formula": "consumption / requests x 1000", "needs": ["requests"], "direction": "context"},
+    {"id": "K6", "name": "Delivery cost per use case in production", "unit": "EUR", "formula": "(people + consumption + platform + data + assurance) / use cases in production", "needs": ["use_cases_production"], "direction": "context"},
+    {"id": "K7", "name": "Governance and assurance share", "unit": "percent", "formula": "assurance / total AI cost x 100", "needs": [], "direction": "context"},
+    {"id": "K8", "name": "Run share", "unit": "percent", "formula": "run cost / total AI cost x 100", "needs": [], "direction": "context"}
+  ]
+}

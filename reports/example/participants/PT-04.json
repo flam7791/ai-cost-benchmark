@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "tool": "aibench",
+    "version": "0.1.0",
+    "scope": "participant PT-04",
+    "taxonomy_version": "0.1.0",
+    "sample_data": true
+  },
+  "cycle": "FY2025",
+  "participant": "PT-04",
+  "status": "included",
+  "base_currency": "EUR",
+  "fx_source": "SAMPLE rates for the synthetic example only. Replace with the source the peer group agrees for the cycle, for example central-bank annual averages.",
+  "min_contributors": 5,
+  "group": {
+    "included": 7
+  },
+  "findings": [],
+  "submission_notes": "",
+  "totals_eur": {
+    "total": 1375278.0,
+    "by_tower": {
+      "people": 729249.0,
+      "licences": 398397.0,
+      "consumption": 10167.0,
+      "platform": 156297.0,
+      "data": 24586.0,
+      "assurance": 17408.0,
+      "enablement": 39173.0
+    },
+    "run": 923635.0,
+    "change": 451642.0
+  },
+  "kpis": [
+    {
+      "id": "K1",
+      "name": "AI spend as a share of IT spend",
+      "unit": "percent",
+      "formula": "total AI cost / IT spend x 100",
+      "direction": "context",
+      "value": 3.97,
+      "peer": {
+        "status": "published",
+        "n": 7,
+        "p25": 3.4,
+        "median": 3.62,
+        "p75": 4.08
+      },
+      "band": "median to P75",
+      "diff_vs_median_pct": 9.7
+    },
+    {
+      "id": "K2",
+      "name": "AI spend per employee",
+      "unit": "EUR",
+      "formula": "total AI cost / employees",
+      "direction": "context",
+      "value": 443.64,
+      "peer": {
+        "status": "published",
+        "n": 7,
+        "p25": 346.48,
+        "median": 409.22,
+        "p75": 482.63
+      },
+      "band": "median to P75",
+      "diff_vs_median_pct": 8.4
+    },
+    {
+      "id": "K3",
+      "name": "Assistant cost per active user per month",
+      "unit": "EUR",
+      "formula": "(licences + consumption) / monthly active users / 12",
+      "direction": "context",
+      "value": 39.0,
+      "peer": {
+        "status": "published",
+        "n": 7,
+        "p25": 38.19,
+        "median": 41.1,
+        "p75": 45.59
+      },
+      "band": "P25 to median",
+      "diff_vs_median_pct": -5.1
+    },
+    {
+      "id": "K4",
+      "name": "Licence utilisation",
+      "unit": "percent",
+      "formula": "monthly active users / paid seats x 100",
+      "direction": "higher-is-better",
+      "value": 80.46,
+      "peer": {
+        "status": "published",
+        "n": 7,
+        "p25": 62.78,
+        "median": 73.85,
+        "p75": 75.62
+      },
+      "band": "above P75",
+      "diff_vs_median_pct": 9.0
+    },
+    {
+      "id": "K5",
+      "name": "Consumption cost per 1,000 requests",
+      "unit": "EUR",
+      "formula": "consumption / requests x 1000",
+      "direction": "context",
+      "value": 5.72,
+      "peer": {
+        "status": "published",
+        "n": 7,
+        "p25": 6.47,
+        "median": 7.65,
+        "p75": 8.34
+      },
+      "band": "below P25",
+      "diff_vs_median_pct": -25.2
+    },
+    {
+      "id": "K6",
+      "name": "Delivery cost per use case in production",
+      "unit": "EUR",
+      "formula": "(people + consumption + platform + data + assurance) / use cases in production",
+      "direction": "context",
+      "value": 156284.7,
+      "peer": {
+        "status": "suppressed",
+        "n": 4,
+        "reason": "fewer than 5 contributors"
+      },
+      "band": null,
+      "diff_vs_median_pct": null
+    },
+    {
+      "id": "K7",
+      "name": "Governance and assurance share",
+      "unit": "percent",
+      "formula": "assurance / total AI cost x 100",
+      "direction": "context",
+      "value": 1.27,
+      "peer": {
+        "status": "published",
+        "n": 7,
+        "p25": 1.34,
+        "median": 1.52,
+        "p75": 1.6
+      },
+      "band": "below P25",
+      "diff_vs_median_pct": -16.4
+    },
+    {
+      "id": "K8",
+      "name": "Run share",
+      "unit": "percent",
+      "formula": "run cost / total AI cost x 100",
+      "direction": "context",
+      "value": 67.16,
+      "peer": {
+        "status": "published",
+        "n": 7,
+        "p25": 64.92,
+        "median": 65.46,
+        "p75": 70.37
+      },
+      "band": "median to P75",
+      "diff_vs_median_pct": 2.6
+    }
+  ],
+  "mix": [
+    {
+      "tower": "people",
+      "label": "AI people",
+      "share_pct": 53.03,
+      "peer_share_pct": {
+        "status": "published",
+        "n": 7,
+        "p25": 42.5,
+        "median": 48.12,
+        "p75": 54.58
+      }
+    },
+    {
+      "tower": "licences",
+      "label": "AI assistant licences",
+      "share_pct": 28.97,
+      "peer_share_pct": {
+        "status": "published",
+        "n": 7,
+        "p25": 25.97,
+        "median": 28.97,
+        "p75": 37.88
+      }
+    },
+    {
+      "tower": "consumption",
+      "label": "Model consumption",
+      "share_pct": 0.74,
+      "peer_share_pct": {
+        "status": "published",
+        "n": 7,
+        "p25": 0.79,
+        "median": 0.87,
+        "p75": 1.06
+      }
+    },
+    {
+      "tower": "platform",
+      "label": "Platform and infrastructure",
+      "share_pct": 11.36,
+      "peer_share_pct": {
+        "status": "published",
+        "n": 7,
+        "p25": 10.59,
+        "median": 11.36,
+        "p75": 12.77
+      }
+    },
+    {
+      "tower": "data",
+      "label": "Data and knowledge preparation",
+      "share_pct": 1.79,
+      "peer_share_pct": {
+        "status": "published",
+        "n": 7,
+        "p25": 2.04,
+        "median": 2.36,
+        "p75": 3.6
+      }
+    },
+    {
+      "tower": "assurance",
+      "label": "Governance and assurance",
+      "share_pct": 1.27,
+      "peer_share_pct": {
+        "status": "published",
+        "n": 7,
+        "p25": 1.34,
+        "median": 1.52,
+        "p75": 1.6
+      }
+    },
+    {
+      "tower": "enablement",
+      "label": "Training and change",
+      "share_pct": 2.85,
+      "peer_share_pct": {
+        "status": "published",
+        "n": 7,
+        "p25": 2.29,
+        "median": 2.85,
+        "p75": 3.82
+      }
+    }
+  ]
+}

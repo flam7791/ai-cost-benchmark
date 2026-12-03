@@ -1,0 +1,15 @@
+[project]
+name = "aibench"
+version = "0.1.0"
+description = "AI cost benchmark: comparable AI unit costs across a peer group, without exposing any one participant."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Flavio Mericio"}]
+dependencies = []
+
+[project.scripts]
+aibench = "aibench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
