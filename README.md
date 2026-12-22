@@ -75,6 +75,8 @@ Check any draft before it goes out: `python evals/check_brief.py reports/latest/
 
 ## Running it in production
 
+Intended use, failure modes and human oversight are in the [system card](SYSTEM_CARD.md).
+
 Designed for production; operated as a prototype. [OPERATIONS.md](OPERATIONS.md) sets out the sample operating model: a release gate before each cycle's results go out (definitions frozen, every exclusion confirmed with the participant, the confidentiality checks green), a collection window with a validation clinic, monitoring of submission quality and brief grounding, every confirmed failure becoming a regression case, and a runbook for the incident that ends a benchmark: a participant's figure reaching someone else.
 
 ## Design decisions

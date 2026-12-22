@@ -28,5 +28,9 @@ jobs:
         run: python evals/check_brief.py reports/example/participants/PT-02.json reports/example/brief_PT-02.md
       - name: Skill limits
         run: python tools/check_limits.py --platform claude-skill agent/benchmark-brief
+      - name: Engineering standards (ai-engineering-framework)
+        run: |
+          pip install "git+https://github.com/flam7791/ai-engineering-framework@v0.3.0"
+          aief check --strict .
       - name: Scrub for internal material
         run: python tools/scrub_check.py .
