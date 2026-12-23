@@ -1,10 +1,16 @@
 # ai-cost-benchmark
 
-**Comparable AI unit costs across a peer group of organisations, without exposing any one of them: a shared cost taxonomy, a submission format each participant fills in, validation that keeps out what cannot be compared, KPIs normalised for currency and size, peer quartiles with a minimum-contributor rule, and an agent that drafts each participant's brief from its own file only.**
+[![checks](https://github.com/flam7791/ai-cost-benchmark/actions/workflows/checks.yml/badge.svg)](https://github.com/flam7791/ai-cost-benchmark/actions/workflows/checks.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
-## The problem
+**Is our AI spend high? A comparison between peers that exposes nobody.**
 
-Every organisation spending on AI is asked the same question by its board: is this a lot? Internal numbers cannot answer it, and comparisons between organisations usually fail in one of two ways. Either each participant counts something different (seats or users, invoices or metered consumption, salaries in or out), so the comparison is meaningless; or the results leak, and a participant can work out a peer's spend, so nobody submits next year. This repository treats a benchmark as a small data product with two promises: everybody counts the same thing, and nobody's figures can be seen by anybody else.
+**The problem.** Every board asks whether its AI spend is high. Comparisons fail because each organisation counts something different, or because a peer's figures can be worked out.
+
+![One participant's position against its peers, with one figure withheld and one participant excluded](docs/img/result.png)
+
+**The result.** One way of counting, checks that exclude what cannot be compared, and quartiles published only from five contributors up. Each participant sees its own position and nobody else's.
+
+> Independent project. Every organisation in it is fictional and all data is synthetic.
 
 ## What it does
 
@@ -97,6 +103,4 @@ More in [docs/design-decisions.md](docs/design-decisions.md).
 
 ## Author
 
-Built by Flavio ([@flam7791](https://github.com/flam7791)), who designs AI adoption, governance and cost management for large organisations and builds AI automation for SMEs.
-
-MIT licence.
+Built by Flavio ([@flam7791](https://github.com/flam7791)). MIT licence.
